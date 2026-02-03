@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { Send, User, Bot, Menu, Plus, MessageSquare } from "lucide-react"; 
+import { Send, User, Bot, Menu, Plus, MessageSquare } from "lucide-react";
 import Spinner from "./Spinner";
 import { InferenceClient } from "@huggingface/inference";
 
