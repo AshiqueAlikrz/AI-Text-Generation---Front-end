@@ -1,6 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import axios from "axios";
-import { Send, User, Bot, Menu, Plus, MessageSquare } from "lucide-react"; // Optional
+import { Send, User, Bot, Menu, Plus, MessageSquare } from "lucide-react"; 
 import Spinner from "./Spinner";
 import { InferenceClient } from "@huggingface/inference";
 
@@ -13,8 +12,9 @@ function Chat() {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
 
-  const HFTOken = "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";
-  const client = new InferenceClient(HFTOken);
+  const HFToken = import.meta.env.VITE_HFToken;
+
+  const client = new InferenceClient(HFToken);
 
   const sendChat = async () => {
     if (!message.trim()) return;
